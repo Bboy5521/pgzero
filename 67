@@ -1,0 +1,19 @@
+import string
+alphabet={}
+for i in string.digits:
+    alphabet[i]=0
+print(alphabet)
+sentence=input("enter your number")
+for i in sentence:
+    if i in alphabet:
+        alphabet[i]+=1
+
+count=0
+print(alphabet)
+for i in alphabet:
+    if alphabet[i]>0:
+        count+=1
+if count==10:
+    print("its a pangram") 
+else:
+    print("its not a pangram")
